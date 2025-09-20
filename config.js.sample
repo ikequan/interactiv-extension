@@ -1,0 +1,4 @@
+// Server base URL
+// For local development: "http://localhost:5001"
+// For production: "https://your-cloud-run-url.run.app"
+const CONFIG = { SERVER_URL: "http://localhost:5001" };

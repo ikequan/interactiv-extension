@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "💬 InterActiv",
+  "version": "1.0.0",
+  "description": "Manage Facebook page engagement by auto-generating and (optionally) auto-submitting human-like replies.",
+  "action": {
+    "default_title": "InterActiv",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "tabs",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "*://*.facebook.com/*",
+    "http://localhost:5000/*",
+    "https://localhost:5000/*",
+    "http://localhost:5001/*",
+    "https://localhost:5001/*",
+    "https://interactiv-server-jqr32bjsda-ew.a.run.app/*",
+    "https://interactiv.vidplus.app/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.facebook.com/*"
+      ],
+      "js": [
+        "config.js",
+        "content_script.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

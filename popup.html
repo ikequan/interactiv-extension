@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>InterActiv</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand"><span class="bubble">💬</span><span class="title">InterActiv</span></div>
+      <button id="settingsBtn" class="gear" title="Settings" aria-label="Settings">⚙️</button>
+    </header>
+    <main>
+      <div class="counter" id="count">0</div>
+      <div class="label">number of comments generated</div>
+      <div class="controls">
+        <button id="generateBtn" class="primary">Generate comment</button>
+        <label class="toggle">
+          <input type="checkbox" id="autoSubmitToggle">
+          <span>Auto submit comment</span>
+        </label>
+      </div>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
